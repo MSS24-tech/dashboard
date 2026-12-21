@@ -1,0 +1,88 @@
+# Retail sales analytics BI theme
+
+[theme]
+font = "'Geist':https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap"
+headingFont = "'Geist':https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap"
+codeFont = "'Geist Mono':https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&display=swap"
+baseFontSize = 14
+baseFontWeight = 400
+codeFontSize = "13px"
+headingFontSizes = ["28px", "20px", "16px", "15px", "14px", "12px"]
+headingFontWeights = [650, 600, 600, 600, 500, 500]
+metricValueFontSize = "1.85rem"
+metricValueFontWeight = 650
+baseRadius = "0.75rem"
+buttonRadius = "0.6rem"
+showWidgetBorder = true
+showSidebarBorder = true
+linkUnderline = false
+paddingTop = "1rem"
+paddingBottom = "3rem"
+
+[theme.light]
+primaryColor = "#795B24"
+backgroundColor = "#F5F3EE"
+secondaryBackgroundColor = "#FFFFFF"
+codeBackgroundColor = "#F0EEE8"
+textColor = "#25231F"
+linkColor = "#6A4D1D"
+borderColor = "#E3DED2"
+codeTextColor = "#484337"
+chartCategoricalColors = [
+    "#80602A",
+    "#287C6B",
+    "#C65B3A",
+    "#765C9B",
+    "#3E7594",
+    "#B08235",
+    "#A24D67",
+    "#536B4C",
+]
+dataframeBorderColor = "#E3DED2"
+dataframeHeaderBackgroundColor = "#F0EEE8"
+dataframeHeaderTextColor = "#514B3F"
+
+[theme.dark]
+primaryColor = "#846126"
+backgroundColor = "#101419"
+secondaryBackgroundColor = "#191F25"
+codeBackgroundColor = "#191F25"
+textColor = "#F0EDE5"
+linkColor = "#D6B978"
+borderColor = "#30363D"
+codeTextColor = "#D2CBB9"
+chartCategoricalColors = [
+    "#D6B978",
+    "#52B49E",
+    "#ED886A",
+    "#B59AD8",
+    "#75B4D3",
+    "#D99C4A",
+    "#D77A91",
+    "#91AA79",
+]
+dataframeBorderColor = "#30363D"
+dataframeHeaderBackgroundColor = "#151A1F"
+dataframeHeaderTextColor = "#CEC7B8"
+
+[theme.sidebar]
+paddingTop = "1rem"
+paddingBottom = "1.5rem"
+
+[theme.light.sidebar]
+backgroundColor = "#EFEEE8"
+secondaryBackgroundColor = "#E8E5DC"
+codeBackgroundColor = "#E8E5DC"
+textColor = "#25231F"
+borderColor = "#DDD7CA"
+primaryColor = "#795B24"
+linkColor = "#6A4D1D"
+
+[theme.dark.sidebar]
+backgroundColor = "#13191E"
+secondaryBackgroundColor = "#1D252B"
+codeBackgroundColor = "#1D252B"
+textColor = "#F0EDE5"
+borderColor = "#30363D"
+primaryColor = "#846126"
+linkColor = "#D6B978"
